@@ -1,0 +1,15 @@
+BEST KENYA COLLEGE BRAND UPDATE
+
+The website theme now follows the supplied college branding:
+- Blue: primary headings, navigation and key design elements
+- Green: highlights, active navigation and primary action buttons
+- White: clean page backgrounds
+- Black/dark grey: readable body text
+- Red: small logo-inspired accents
+
+IMPORTANT GITHUB PAGES UPLOAD:
+Upload the complete contents of this folder, including the css and js folders.
+Keep the folder names and file paths unchanged. The homepage must be named index.html.
+If an old CSS version is cached, refresh the page or open it in a private tab.
+
+The contact details in the demo are placeholders. Replace them with verified college contact details before publishing.
